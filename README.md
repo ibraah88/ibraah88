@@ -1,5 +1,5 @@
 
-# Hi, I'm Ibraah.
+# Hi, I'm Ibra.
 
 **Senior Software Engineer & Founder of [IDLABS IO](https://idlabs.io)**
 
