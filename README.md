@@ -1,15 +1,15 @@
-![Ibra Diop — Engineering · AI Systems · Open Source](./banner.gif)
 
+![Ibra Diop — Engineering · AI Systems · Open Source](./banner.gif)
 
 # Hi, I'm Ibra.
 
-**Senior Software Engineer · Founder of [IDLABS IO](https://idlabs.io/)**  
+**Senior Software Engineer · Founder of [IDLABS IO](https://idlabs.io/)**
 
 Paris, France
 
 I design, build and scale software systems. Over the past 10+ years, I've worked on complex engineering projects across banking, finance, media and enterprise technology.
 
-I currently work with @BPCE and have previously contributed to projects at LCL, FDJ UNITED, @Bearingpoint, LVMH and @LesEchos.
+I currently work with [BPCE](https://github.com/BPCE) and have previously contributed to projects at LCL, FDJ UNITED, [BearingPoint](https://github.com/bearingpoint), LVMH and [Les Echos](https://github.com/LesEchos).
 
 Beyond consulting, I build products at the intersection of software engineering, artificial intelligence and open source.
 
