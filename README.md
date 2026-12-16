@@ -1,8 +1,6 @@
 
 ![Ibra Diop — Engineering · AI Systems · Open Source](./banner.gif)
 
-# Hi, I'm Ibra.
-
 **Senior Software Engineer · Founder of [IDLABS IO](https://idlabs.io/)**
 
 Paris, France
@@ -13,7 +11,7 @@ I currently work with [BPCE](https://github.com/BPCE) and have previously contri
 
 Beyond consulting, I build products at the intersection of software engineering, artificial intelligence and open source.
 
-## Projects
+## Selected Projects
 
 | Project | Focus |
 | --- | --- |
@@ -38,7 +36,8 @@ Agen Studio and SimpleRAG are independent projects in development.
 | Languages | TypeScript, JavaScript |
 | Backend | Node.js, NestJS, Fastify |
 | Frontend | Angular, Tailwind CSS |
-| Data | PostgreSQL, Redis, Kafka |
+| Data | PostgreSQL, Redis |
+| Messaging & Event Streaming | Kafka |
 | Infrastructure | Docker, Linux, S3, CI/CD |
 | AI | LLMs, RAG, AI agents |
 
