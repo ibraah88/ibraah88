@@ -38,7 +38,7 @@ Agen Studio, SimpleRAG and Humode are independent projects in development.
 | Languages | TypeScript, JavaScript |
 | Backend | Node.js, NestJS, Fastify |
 | Frontend | Angular, Tailwind CSS |
-| Data | PostgreSQL, MongoDB, Redis |
+| Data en Databases & Caching | PostgreSQL, MongoDB, Redis |
 | Messaging & Event Streaming | Kafka |
 | Infrastructure | Docker, Linux, S3, CI/CD |
 | AI | LLMs, RAG, AI agents |
