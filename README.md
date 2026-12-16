@@ -16,10 +16,11 @@ Beyond consulting, I build products at the intersection of software engineering,
 | Project | Focus |
 | --- | --- |
 | [Apiora Studio](https://github.com/BPCE/apiora-studio) | Open-source API tooling at BPCE |
-| Agen Studio | Exploring local-first, Git-native agentic software engineering |
-| SimpleRAG | Exploring private AI infrastructure and retrieval-augmented generation |
+| Agen Studio | Local-first, Git-native agentic software engineering |
+| SimpleRAG | Private AI infrastructure and retrieval-augmented generation |
+| Humode | Privacy-first, neuro-adaptive AI and human–AI interaction |
 
-Agen Studio and SimpleRAG are independent projects in development.
+Agen Studio, SimpleRAG and Humode are independent projects in development.
 
 ## Engineering Focus
 
@@ -27,6 +28,7 @@ Agen Studio and SimpleRAG are independent projects in development.
 - API design, governance & developer experience
 - Performance engineering & software quality
 - Agentic systems, RAG & private AI infrastructure
+- Human–AI interaction & adaptive systems
 - Open-source software
 
 ## Technology Stack
