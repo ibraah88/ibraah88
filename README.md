@@ -9,7 +9,7 @@ Paris, France
 
 I design, build and scale software systems. Over the past 10+ years, I've worked on complex engineering projects across banking, finance, media and enterprise technology.
 
-I currently work with BPCE and have previously contributed to projects at LCL, FDJ UNITED, BearingPoint, LVMH and Les Echos.
+I currently work with @BPCE and have previously contributed to projects at LCL, FDJ UNITED, @Bearingpoint, LVMH and @LesEchos.
 
 Beyond consulting, I build products at the intersection of software engineering, artificial intelligence and open source.
 
