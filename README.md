@@ -38,7 +38,7 @@ Agen Studio and SimpleRAG are independent projects in development.
 | Languages | TypeScript, JavaScript |
 | Backend | Node.js, NestJS, Fastify |
 | Frontend | Angular, Tailwind CSS |
-| Data | PostgreSQL, Redis |
+| Data | PostgreSQL, Redis, Kafka |
 | Infrastructure | Docker, Linux, S3, CI/CD |
 | AI | LLMs, RAG, AI agents |
 
