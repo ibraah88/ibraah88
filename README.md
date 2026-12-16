@@ -1,5 +1,5 @@
 
-![Ibra Diop — Engineering · AI Systems · Open Source](./banner-base64.gif)
+![Ibra Diop — Engineering · AI Systems · Open Source](./banner-matrix.gif)
 
 **Senior Software Engineer · Founder of [IDLABS IO](https://idlabs.io/)**
 
