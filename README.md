@@ -1,3 +1,4 @@
+![Ibra Diop — Engineering · AI Systems · Open Source](./banner.gif)
 
 # Hi, I'm Ibra.
 
