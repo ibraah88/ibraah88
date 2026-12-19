@@ -15,16 +15,6 @@ Design, model, validate and govern OpenAPI specifications through a modern devel
 [![GitHub forks](https://img.shields.io/github/forks/BPCE/apiora-studio?style=flat-square&logo=github)](https://github.com/BPCE/apiora-studio/forks)
 [![GitHub release](https://img.shields.io/github/v/release/BPCE/apiora-studio?style=flat-square)](https://github.com/BPCE/apiora-studio/releases)
 
-## Entrepreneurial Ventures
-
-Beyond software engineering and open-source contributions, I build digital products and technology businesses addressing real-world needs.
-
-| Venture | Industry | Description |
-| --- | --- | --- |
-| [Blu Africa](https://blu.africa) | Technology & Venture Studio | Building digital products, marketplaces and technology platforms for African markets. |
-| [Diaspora.immo](https://diaspora.immo) | PropTech | A real estate platform connecting Senegal with the global diaspora. |
-| [LEST](https://getlest.com) | FitnessTech | A mobile fitness product focused on weighted training, rucking and performance tracking. |
-
 ---
 
 ## About Me
@@ -59,6 +49,15 @@ Beyond consulting, I build products at the intersection of software engineering,
 | Messaging & Event Streaming | Kafka |
 | Infrastructure | Docker, Linux, S3, CI/CD |
 | AI | LLMs, RAG, AI agents |
+
+## Companies & Ventures
+
+Alongside my engineering work, I build technology companies and independent digital products.
+
+- [IDLABS IO](https://idlabs.io/)
+- [Blu Africa](https://blu.africa/)
+- [LEST](https://getlest.com/)
+- [Diaspora.immo](https://diaspora.immo/)
 
 ## Engineering Philosophy
 
