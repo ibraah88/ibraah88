@@ -1,6 +1,24 @@
 
 ![Ibra Diop — Engineering · AI Systems · Open Source](./banner-matrix.gif)
 
+## Featured Open Source Project
+
+<a href="https://github.com/BPCE/apiora-studio">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=BPCE&repo=apiora-studio&theme=github_dark&hide_border=false" alt="Apiora Studio" />
+</a>
+
+**[Apiora Studio](https://github.com/BPCE/apiora-studio)** — An open-source, collaborative API Design Studio built at BPCE.
+
+Design, model, validate and govern OpenAPI specifications through a modern developer experience.
+
+[![GitHub stars](https://img.shields.io/github/stars/BPCE/apiora-studio?style=flat-square&logo=github)](https://github.com/BPCE/apiora-studio/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/BPCE/apiora-studio?style=flat-square&logo=github)](https://github.com/BPCE/apiora-studio/forks)
+[![GitHub release](https://img.shields.io/github/v/release/BPCE/apiora-studio?style=flat-square)](https://github.com/BPCE/apiora-studio/releases)
+
+---
+
+## About Me
+
 **Senior Software Engineer · Founder of [IDLABS IO](https://idlabs.io/)**
 
 Paris, France
@@ -10,17 +28,6 @@ I design, build and scale software systems. Over the past 10+ years, I've worked
 I currently work with [BPCE](https://github.com/BPCE) and have previously contributed to projects at LCL, FDJ UNITED, [BearingPoint](https://github.com/bearingpoint), LVMH and [Les Echos](https://github.com/LesEchos).
 
 Beyond consulting, I build products at the intersection of software engineering, artificial intelligence and open source.
-
-## Selected Projects
-
-| Project | Focus |
-| --- | --- |
-| [Apiora Studio](https://github.com/BPCE/apiora-studio) | Open-source API tooling at BPCE |
-| Agen Studio | Local-first, Git-native agentic software engineering |
-| SimpleRAG | Private AI infrastructure and retrieval-augmented generation |
-| Humode | Privacy-first, neuro-adaptive AI and human–AI interaction |
-
-Agen Studio, SimpleRAG and Humode are independent projects in development.
 
 ## Engineering Focus
 
