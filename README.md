@@ -15,6 +15,16 @@ Design, model, validate and govern OpenAPI specifications through a modern devel
 [![GitHub forks](https://img.shields.io/github/forks/BPCE/apiora-studio?style=flat-square&logo=github)](https://github.com/BPCE/apiora-studio/forks)
 [![GitHub release](https://img.shields.io/github/v/release/BPCE/apiora-studio?style=flat-square)](https://github.com/BPCE/apiora-studio/releases)
 
+## Entrepreneurial Ventures
+
+Beyond software engineering and open-source contributions, I build digital products and technology businesses addressing real-world needs.
+
+| Venture | Industry | Description |
+| --- | --- | --- |
+| [Blu Africa](https://blu.africa) | Technology & Venture Studio | Building digital products, marketplaces and technology platforms for African markets. |
+| [Diaspora.immo](https://diaspora.immo) | PropTech | A real estate platform connecting Senegal with the global diaspora. |
+| [LEST](https://getlest.com) | FitnessTech | A mobile fitness product focused on weighted training, rucking and performance tracking. |
+
 ---
 
 ## About Me
@@ -27,7 +37,7 @@ I design, build and scale software systems. Over the past 10+ years, I've worked
 
 I currently work with [BPCE](https://github.com/BPCE) and have previously contributed to projects at LCL, FDJ UNITED, [BearingPoint](https://github.com/bearingpoint), LVMH and [Les Echos](https://github.com/LesEchos).
 
-Beyond consulting, I build products at the intersection of software engineering, artificial intelligence and open source.
+Beyond consulting, I build products at the intersection of software engineering, artificial intelligence, entrepreneurship and open source.
 
 ## Engineering Focus
 
