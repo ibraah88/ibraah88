@@ -54,10 +54,12 @@ Beyond consulting, I build products at the intersection of software engineering,
 
 Alongside my engineering work, I build technology companies and independent digital products.
 
-- [IDLABS IO](https://idlabs.io/)
-- [Blu Africa](https://blu.africa/)
-- [LEST](https://getlest.com/)
-- [Diaspora.immo](https://diaspora.immo/)
+| Venture | Description |
+| --- | --- |
+| [IDLABS IO](https://idlabs.io/) | Software engineering, technology consulting and product development. |
+| [Blu Africa](https://blu.africa/) | Digital products and technology solutions for African markets. |
+| [LEST](https://getlest.com/) | Fitness technology and digital products for training and performance. |
+| [Diaspora.immo](https://diaspora.immo/) | Real estate platform connecting Senegal with the global diaspora. |
 
 ## Engineering Philosophy
 
