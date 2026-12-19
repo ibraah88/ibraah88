@@ -7,7 +7,7 @@
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=BPCE&repo=apiora-studio&theme=github_dark&hide_border=false" alt="Apiora Studio" />
 </a>
 
-**[Apiora Studio](https://github.com/BPCE/apiora-studio)** — An open-source, collaborative API Design Studio built at BPCE.
+**[Apiora Studio](https://github.com/BPCE/apiora-studio)** — An open-source, collaborative API Design Studio built at [BPCE](https://github.com/BPCE).
 
 Design, model, validate and govern OpenAPI specifications through a modern developer experience.
 
