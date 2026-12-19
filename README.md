@@ -144,7 +144,7 @@ Alongside my engineering work, I build technology companies and independent digi
 
 ### Engineering. Intelligence. Entrepreneurship.
 
-[IDLABS IO](https://idlabs.io/) · [LinkedIn](https://www.linkedin.com/in/ibraah/) · [GitHub](https://github.com/diopibraah)
+[IDLABS IO](https://idlabs.io/) · [LinkedIn](https://www.linkedin.com/in/ibraah/) · [GitHub](https://github.com/ibraah88)
 
 *Build with purpose. Engineer with discipline. Share with the community.*
 
